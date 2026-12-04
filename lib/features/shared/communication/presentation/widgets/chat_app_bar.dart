@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' as legacy_material;
+import 'package:material_ui/material_ui.dart';
 import 'package:hugeicons/hugeicons.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
@@ -6,14 +8,14 @@ import 'package:serviko_app/core/theme/text_styles.dart';
 import 'package:serviko_app/core/widgets/back_button_widget.dart';
 import 'package:serviko_app/features/shared/communication/domain/entities/provider_directory_entity.dart';
 
-// AppBar for Chat Screen with contact's profile image, name and call action buttons
-AppBar buildChatAppBar({
+// AppBar for Chat Screen (uses legacy AppBar required by zego_zimkit)
+legacy_material.AppBar buildChatAppBar({
   required BuildContext context,
   required ProviderDirectoryEntity contact,
   required VoidCallback onAudioCallPressed,
   required VoidCallback onVideoCallPressed,
 }) {
-  return AppBar(
+  return legacy_material.AppBar(
     titleSpacing: 0,
     leading: const BackButtonWidget(),
     title: Row(

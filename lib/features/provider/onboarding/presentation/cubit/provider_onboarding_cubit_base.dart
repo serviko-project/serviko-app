@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/usecases/delete_document_usecase.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/usecases/get_categories_usecase.dart';

@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' as legacy_material;
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
@@ -94,9 +96,9 @@ class _ChatScreenState extends State<ChatScreen> {
               color: AppColors.surface,
               borderRadius: BorderRadius.circular(AppSizes.radiusXl),
             ),
-            inputDecoration: const InputDecoration(
+            inputDecoration: const legacy_material.InputDecoration(
               hintText: 'Message',
-              border: InputBorder.none,
+              border: legacy_material.InputBorder.none,
               isDense: true,
               contentPadding: EdgeInsets.symmetric(
                 horizontal: AppSizes.md,

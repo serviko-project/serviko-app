@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 import 'package:serviko_app/core/theme/text_styles.dart';
 import 'package:serviko_app/features/user/category/presentation/cubit/category_details_cubit.dart';

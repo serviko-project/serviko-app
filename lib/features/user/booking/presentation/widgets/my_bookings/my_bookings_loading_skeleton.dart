@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
 import 'package:serviko_app/features/user/booking/domain/entities/booking_entity.dart';

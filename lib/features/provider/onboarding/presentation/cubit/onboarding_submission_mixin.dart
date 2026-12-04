@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/core/usecases/usecase.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/usecases/submit_application_usecase.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/usecases/submit_category_request_usecase.dart';

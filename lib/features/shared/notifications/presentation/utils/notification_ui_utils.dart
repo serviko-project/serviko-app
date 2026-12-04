@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 
 abstract final class NotificationUiUtils {

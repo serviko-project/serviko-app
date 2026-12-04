@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 
 // Card container for receipt sections

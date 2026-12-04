@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/features/user/booking/domain/entities/review_entity.dart';
 import 'package:serviko_app/features/user/home/presentation/widgets/service_detail/review_card.dart';
 import 'package:skeletonizer/skeletonizer.dart';

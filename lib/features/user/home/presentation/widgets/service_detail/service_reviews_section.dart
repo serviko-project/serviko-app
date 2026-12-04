@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:serviko_app/features/user/home/presentation/widgets/service_detail/load_more_reviews_button.dart';
 import 'package:serviko_app/features/user/home/presentation/widgets/service_detail/review_cards_skeletonizer_widget.dart';

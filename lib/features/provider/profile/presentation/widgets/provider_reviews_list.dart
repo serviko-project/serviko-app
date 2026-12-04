@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
 import 'package:serviko_app/core/widgets/custom_button.dart';
 import 'package:serviko_app/features/provider/profile/presentation/widgets/provider_review_card.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:serviko_app/core/constants/app_colors.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
@@ -16,11 +16,29 @@ abstract final class AppTheme {
       brightness: Brightness.light,
     );
 
+    final poppinsTheme = GoogleFonts.poppinsTextTheme();
+
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       scaffoldBackgroundColor: AppColors.scaffoldBackground,
-      textTheme: GoogleFonts.poppinsTextTheme(),
+      textTheme: TextTheme(
+        displayLarge: poppinsTheme.displayLarge,
+        displayMedium: poppinsTheme.displayMedium,
+        displaySmall: poppinsTheme.displaySmall,
+        headlineLarge: poppinsTheme.headlineLarge,
+        headlineMedium: poppinsTheme.headlineMedium,
+        headlineSmall: poppinsTheme.headlineSmall,
+        titleLarge: poppinsTheme.titleLarge,
+        titleMedium: poppinsTheme.titleMedium,
+        titleSmall: poppinsTheme.titleSmall,
+        bodyLarge: poppinsTheme.bodyLarge,
+        bodyMedium: poppinsTheme.bodyMedium,
+        bodySmall: poppinsTheme.bodySmall,
+        labelLarge: poppinsTheme.labelLarge,
+        labelMedium: poppinsTheme.labelMedium,
+        labelSmall: poppinsTheme.labelSmall,
+      ),
 
       // ---- AppBar ----
       appBarTheme: const AppBarTheme(

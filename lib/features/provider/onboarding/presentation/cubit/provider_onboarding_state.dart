@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/entities/category_entity.dart';
 import 'package:serviko_app/features/provider/onboarding/domain/entities/provider_profile_entity.dart';
 

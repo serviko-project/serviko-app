@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:serviko_app/core/widgets/custom_error_widget.dart';
 import 'package:serviko_app/features/user/booking/domain/entities/booking_entity.dart';

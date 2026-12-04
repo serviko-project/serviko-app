@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:serviko_app/core/constants/app_sizes.dart';
 import 'package:serviko_app/features/shared/communication/domain/entities/provider_directory_entity.dart';
 import 'package:serviko_app/features/shared/communication/presentation/models/inbox_entry.dart';
